@@ -1,0 +1,19 @@
+[project]
+name = "typus"
+version = "0.1.0"
+description = "Fixes my typos as I type"
+readme = "README.md"
+authors = [
+    { name = "melvincojon", email = "147196962+melvincojon@users.noreply.github.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "pynput>=1.8.2",
+]
+
+[project.scripts]
+typus = "typus:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
