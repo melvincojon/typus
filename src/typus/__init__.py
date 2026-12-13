@@ -1,10 +1,32 @@
 from pynput import keyboard
 
 word = []
+typos = {"teh" : "the",
+        "youi" : "you",
+        "convcept" : "concept"}
+
+# returns the fix with the right upper and lower cases
+def match_case(typo, fix):
+    if typo.isupper(): 
+        return fix.upper()
+    elif typo.islower(): 
+        return fix
+    elif typo[0].isupper(): 
+        return fix.capitalize()
+    else: 
+        return fix
 
 def finish_word():
     if word:
-        print(''.join(word))
+        finished = ''.join(word)
+
+        # check if word is a typo
+        if finished.lower() in typos:
+                case_fixed = match_case(finished, typos[finished.lower()])
+                print(f"typo: {finished} -> {case_fixed}")
+
+        else:
+            print(finished)
     
     word.clear()
 
