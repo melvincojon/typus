@@ -13,4 +13,4 @@ Typus is built for everyday writing (docs, notes, chat boxes), not for code.
 
 ## Privacy
 
-Typus never saves what you type.
+Typus never saves what you type. To learn your typos, it saves only typo → fix pairs (like `youi → you`), never sentences or anything else you write.
